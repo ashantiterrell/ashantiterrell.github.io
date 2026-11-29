@@ -1,0 +1,2 @@
+# Kawaii Tech professional portfolio
+Open index.html locally to preview. Upload all five files to the root of your public GitHub Pages repository, replacing older versions. In Settings > Pages select Deploy from a branch, main, / (root). The avatar is an AI-generated illustration, not a verified likeness. No external fonts or libraries are required. Theme preferences are stored locally when available. Decorative animation stops automatically and respects reduced-motion preferences. Review all professional claims before publishing.
