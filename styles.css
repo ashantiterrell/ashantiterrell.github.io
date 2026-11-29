@@ -14,3 +14,23 @@ body{font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic",Meiryo,sans
 .project-title{font-size:clamp(36px,6vw,68px)}.project-metrics{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}.project-metrics h3{font-size:30px;color:var(--accent)}.project-chart{margin-top:24px}.bar-label{display:flex;justify-content:space-between;gap:12px}.bar-track{height:22px;background:var(--band);border-radius:12px;overflow:hidden;margin:8px 0 20px}.bar-track div{height:100%;background:#9862a9;border-radius:12px}.bar-track.target div{background:#bd6594}.project-chart small{margin-top:12px}
 
 .lab-icon{display:block;font-size:42px;margin-bottom:12px}.lab-card{display:flex;flex-direction:column;align-items:flex-start}.lab-card .button{margin-top:auto}.project-detail{max-width:1000px}.project-detail h2{margin-top:30px}.table-scroll{overflow-x:auto;margin:20px 0}table{border-collapse:collapse;width:100%;background:var(--card)}th,td{padding:12px;text-align:left;border:1px solid var(--line)}th{background:var(--band)}.exhibit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}.exhibit-grid figure{margin:0;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:20px}.exhibit-grid img{width:100%;height:auto;display:block;background:white;border-radius:8px}.exhibit-grid figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+
+.project-avatar{margin:0;max-width:440px}.project-avatar img{display:block;width:100%;height:auto;border-radius:24px}@media print{.project-avatar{display:none!important}}
+
+/* Responsive homepage heading */
+#home .hero-grid > div{min-width:0;container-type:inline-size}
+#home .portfolio-heading{letter-spacing:-.025em;line-height:1.15;font-size:clamp(24px,5vw,64px)}
+#home .portfolio-heading .portfolio-name{display:block;white-space:nowrap;color:inherit;font-size:clamp(16px,9.1cqi,48px);letter-spacing:-.02em;margin-bottom:10px}
+#home .portfolio-heading .portfolio-title{display:block;color:inherit;font-size:clamp(25px,11cqi,64px);letter-spacing:-.025em}
+#home .portfolio-heading .portfolio-dot{color:var(--accent)}
+
+#home .portfolio-heading .portfolio-title{white-space:nowrap;font-size:clamp(15px,8.5cqi,48px);letter-spacing:-.02em}
+#home .portfolio-heading .heading-blossom{font-size:.72em;vertical-align:.08em;letter-spacing:0}
+
+/* Floral name and technology title */
+#home .portfolio-heading .portfolio-name{font-size:clamp(12px,7.4cqi,44px);letter-spacing:0}
+#home .portfolio-heading .portfolio-title{font-size:clamp(15px,9cqi,50px);letter-spacing:0}
+#home .portfolio-heading .heading-blossom{font-size:.72em;color:inherit}
+
+/* Read aloud toolbar, matching both Sakura themes */
+.reader-toolbar{background:var(--band);border-bottom:1px solid var(--line);color:var(--ink)}.reader-inner{max-width:1120px;margin:auto;padding:12px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.reader-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.reader-controls button,.reader-controls select{font:inherit;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:20px;padding:7px 12px;min-height:40px}.reader-controls button:not(:disabled){cursor:pointer}.reader-controls button:disabled{opacity:.6}.reader-controls button[data-reader=read]:not(:disabled){background:var(--button);color:var(--button-text)}.reader-controls label{font-size:14px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}.reader-controls select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.reader-status{width:100%;font-size:13px;color:var(--muted);margin:0}.reader-inner strong{font-size:15px}
