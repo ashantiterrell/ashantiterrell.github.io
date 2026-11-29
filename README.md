@@ -5,3 +5,10 @@ November 2026: Updated resume, home metrics and credential inventory from master
 All nine pages now have individual avatar illustrations. The résumé page includes a downloadable public PDF. Upload all files at repository root.
 
 Read aloud: use the toolbar above page content. Browser speech support and voices vary; reading speed can be set before starting. Images and linked PDFs are not narrated.
+
+Research page added: Beyond the Exam, full manuscript text and tables, descriptive chart and proposed CLIP framework. Existing read-aloud controls apply.
+
+## Floating accessibility and visitor analytics
+The bottom-right Accessibility menu includes read aloud, playback controls, speed, text size, contrast, reading-friendly font and reduced motion. Preferences are stored locally. This is not a certification of ADA or WCAG compliance. Test keyboard navigation, zoom, contrast and assistive technologies on the live site.
+
+Visitor analytics is OFF by default. Create a free Cloudflare Web Analytics site at https://dash.cloudflare.com/ using your actual published hostname. Choose manual installation and copy the public token from the provided beacon snippet. In analytics.js replace the empty string in const token='' with that token, then commit the file. Review the provider privacy terms and add an appropriate site privacy notice before enabling. View aggregate traffic in the Cloudflare dashboard. No historical counts are available before activation. Do not insert an account API key.

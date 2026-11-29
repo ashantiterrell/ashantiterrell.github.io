@@ -1,0 +1,2 @@
+/* Optional Cloudflare Web Analytics. Set the public site token below after setup. */
+(()=>{const token='';if(!token||navigator.globalPrivacyControl===true||navigator.doNotTrack==='1')return;const script=document.createElement('script');script.defer=true;script.src='https://static.cloudflareinsights.com/beacon.min.js';script.setAttribute('data-cf-beacon',JSON.stringify({token}));document.head.append(script);})();
