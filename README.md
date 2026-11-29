@@ -1,2 +1,3 @@
-# Kawaii Tech professional portfolio
-Open index.html locally to preview. Upload all five files to the root of your public GitHub Pages repository, replacing older versions. In Settings > Pages select Deploy from a branch, main, / (root). The avatar is an AI-generated illustration, not a verified likeness. No external fonts or libraries are required. Theme preferences are stored locally when available. Decorative animation stops automatically and respects reduced-motion preferences. Review all professional claims before publishing.
+# Ashanti Mia Terrell's Tech Portfolio
+
+Upload the six individual files in this package to the root of the GitHub Pages repository. Keep the filenames unchanged. GitHub Pages should deploy from main, / (root). Open index.html for the homepage and resume.html for the printable professional résumé. The decorative avatar is an illustration. Review professional claims before publication.
