@@ -1,1 +1,1 @@
-Upload all eight files to the root of the GitHub Pages repository. Pages: index.html, resume.html, certifications.html. Review credential titles and completion status before publishing. No certificate PDFs are included.
+Upload all extracted files to the root of your GitHub Pages repository. Keep exact filenames. Pages: index.html, resume.html, certifications.html. Decorative petals stop automatically and respect reduced motion. Public credential links have not been independently tested.
