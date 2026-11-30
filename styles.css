@@ -84,3 +84,14 @@ nav{gap:12px} #links{gap:clamp(10px,1.2vw,16px)}
 @media(max-width:400px){.impact-grid{gap:16px}.impact-grid strong{font-size:20px}nav .brand{font-size:22px}nav #theme,nav #menu{padding:7px 10px;font-size:13px}}
 @media(max-width:330px){.impact-grid{grid-template-columns:1fr}}
 @media print{nav .access-widget{display:none!important}}
+
+/* Phase 5: executive recommendation */
+.recommendation-card{padding:clamp(18px,4vw,36px);overflow-wrap:anywhere;max-width:100%}
+.recommendation-card blockquote{margin:0 0 1.25rem;padding-inline-start:clamp(12px,3vw,24px);border-inline-start:3px solid var(--accent);font-style:italic}
+.recommendation-card blockquote p{color:var(--ink);margin:0 0 1em}
+.recommendation-card .recommendation-author{color:var(--ink);border-top:1px solid var(--line);padding-top:1rem}
+.recommendation-card details{border-block:1px solid var(--line);padding:8px 0;margin:1rem 0}
+.recommendation-card summary{cursor:pointer;color:var(--accent);font-weight:700;min-height:44px;padding:10px 4px}
+.recommendation-card summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.recommendation-card details[open] blockquote{margin-top:1rem}
+.recommendation-card a{text-decoration:underline;text-underline-offset:3px}
