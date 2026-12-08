@@ -18,3 +18,8 @@ Contact form uses FormSubmit; submit a test message and confirm the activation e
 
 ## Site organization
 Home is a concise overview; Portfolio contains professional cases, academic projects and future program design. Research, Experience, Credentials and Contact are separate destinations. Existing contact and counter activation requirements remain unchanged.
+
+Homepage counter uses hits.sh (external service; counts page loads, not unique people). No account configured; service availability must be tested after publishing. Honors browser privacy signals. Continuous decorative blossoms respect reduced motion settings.
+
+## TPM edition
+Homepage prioritizes professional delivery. Added three case studies grounded in existing career history; removed unfinished certification concept from public project listing. Existing resume downloads unchanged. Counter and contact service remain externally dependent.
