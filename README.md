@@ -2,7 +2,7 @@ Upload all files to the root of your existing GitHub Pages repository. Includes 
 
 November 2026: Updated resume, home metrics and credential inventory from master employment profile. Private master document not published.
 
-All nine pages now have individual avatar illustrations. The résumé page includes a downloadable public PDF. Upload all files at repository root.
+Anime avatar illustrations have been removed; technical exhibits and credential badges remain. The résumé page includes a downloadable public PDF. Upload all files at repository root.
 
 Read aloud: use the toolbar above page content. Browser speech support and voices vary; reading speed can be set before starting. Images and linked PDFs are not narrated.
 

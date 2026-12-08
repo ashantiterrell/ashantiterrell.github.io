@@ -60,3 +60,6 @@ html[data-access-motion=true] .sakura-drift{display:none!important}
 
 /* TPM positioning */
 #home .portfolio-heading .portfolio-title{white-space:normal;font-size:clamp(25px,7.5cqi,48px);line-height:1.12} #home .portfolio-heading .portfolio-name{white-space:normal;font-size:clamp(20px,7cqi,42px)} .featured-grid article,.cases article{min-width:0;overflow-wrap:anywhere} .featured-grid img,.cases img{max-width:100%;height:auto} .cases article[id]{scroll-margin-top:100px} details summary{cursor:pointer;font-weight:700}
+
+/* Avatar-free introductory layouts */
+.hero-grid,.credential-intro,.resume-intro{grid-template-columns:minmax(0,1fr)}
